@@ -27,3 +27,25 @@ ul li a {
 ul li a:hover {
   background-color: #111111;
 }
+
+#register-form{
+ display: block;
+}
+label{
+  display:block;
+  padding:5px;
+}
+button
+  {
+  display:block;
+  padding:5px;
+  margin-top:10px;
+    text-align: center;
+
+
+}
+#register-form{
+  width: 200px;
+  text-align: center;
+background-color:red;
+}
